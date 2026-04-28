@@ -1,0 +1,304 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Google Fonts ── */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
+
+/* ── CSS Design Tokens ── */
+:root {
+  --brand-50:  #EEEDFE;
+  --brand-100: #CECBF6;
+  --brand-400: #7F77DD;
+  --brand-600: #534AB7;
+  --brand-800: #3C3489;
+  --brand-900: #26215C;
+
+  --teal-50:  #E1F5EE;
+  --teal-400: #1D9E75;
+  --teal-600: #0F6E56;
+
+  --coral-400: #D85A30;
+
+  --amber-400: #EF9F27;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+  --shadow-lg: 0 12px 40px rgba(0,0,0,0.10);
+
+  --transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ── Base Styles ── */
+* { box-sizing: border-box; }
+
+html[dir="rtl"] body {
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+}
+html[dir="ltr"] body {
+  font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #F7F6FF;
+  color: #1a1a2e;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #AFA9EC; border-radius: 3px; }
+
+/* ── Selection ── */
+::selection { background: var(--brand-100); color: var(--brand-900); }
+
+/* ── Focus Ring ── */
+:focus-visible {
+  outline: 2px solid var(--brand-400);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+/* ── Transitions ── */
+button, a, input, select, textarea {
+  transition: all var(--transition);
+}
+
+/* ── Animations ── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes waveBar {
+  0%, 100% { transform: scaleY(0.4); }
+  50%       { transform: scaleY(1); }
+}
+
+@keyframes recordPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(216, 90, 48, 0.4); }
+  50%       { box-shadow: 0 0 0 12px rgba(216, 90, 48, 0); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-fade-in { animation: fadeIn 0.4s ease-out both; }
+.animate-wave { animation: waveBar 1s ease-in-out infinite; }
+.animate-record-pulse { animation: recordPulse 1.5s ease-in-out infinite; }
+
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* ── RTL / LTR Helpers ── */
+.rtl-flip { transform: scaleX(-1); }
+
+/* ── Card Base ── */
+.card {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(127, 119, 221, 0.1);
+}
+
+/* ── Button Base ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  border: none;
+  padding: 10px 20px;
+  font-size: 14px;
+  transition: all var(--transition);
+}
+
+.btn-primary {
+  background: var(--brand-600);
+  color: white;
+}
+.btn-primary:hover { background: var(--brand-800); transform: translateY(-1px); }
+.btn-primary:active { transform: translateY(0); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--brand-600);
+  border: 1.5px solid var(--brand-200);
+}
+.btn-ghost:hover { background: var(--brand-50); }
+
+/* ── Score Ring ── */
+.score-ring {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Wave bars (recording) ── */
+.wave-bar {
+  width: 4px;
+  background: var(--brand-400);
+  border-radius: 2px;
+  transform-origin: bottom;
+}
+
+/* ── Page transition ── */
+.page-enter {
+  animation: fadeIn 0.35s ease-out both;
+}
+
+/* ── Kid-Friendly Styles ── */
+@keyframes star-twinkle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.15); }
+}
+
+@keyframes mascot-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pop-in {
+  0% { transform: scale(0); opacity: 0; }
+  60% { transform: scale(1.2); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes float-gentle {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(127, 119, 221, 0.4); }
+  50% { box-shadow: 0 0 0 15px rgba(127, 119, 221, 0); }
+}
+
+@keyframes confetti-fall {
+  0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(110vh) rotate(720deg); opacity: 0; }
+}
+
+.animate-mascot-bounce {
+  animation: mascot-bounce 2s ease-in-out infinite;
+}
+
+.animate-pop {
+  animation: pop-in 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.animate-float {
+  animation: float-gentle 3s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.star-shine {
+  animation: star-twinkle 1.5s ease-in-out infinite;
+}
+
+.kid-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 24px;
+  border: 3px solid transparent;
+  background-clip: padding-box;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.06), 0 0 0 3px rgba(127, 119, 221, 0.08);
+  transition: all 0.3s ease;
+}
+
+.kid-button {
+  border-radius: 20px;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 16px 32px;
+  transition: all 0.2s ease;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  border: none;
+  cursor: pointer;
+}
+
+.kid-button:hover {
+  transform: scale(1.05) translateY(-3px);
+}
+
+.kid-button:active {
+  transform: scale(0.97);
+}
+
+.kid-letter-card {
+  font-family: 'Amiri', serif;
+  font-size: 36px;
+  font-weight: 700;
+  border-radius: 20px;
+  transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+}
+
+.kid-letter-card:hover {
+  transform: scale(1.15) rotate(-5deg);
+}
+
+.kid-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #FFD700, #FFA000);
+  color: #5D4037;
+  box-shadow: 0 4px 12px rgba(255, 193, 7, 0.3);
+}
+
+.rainbow-text {
+  background: linear-gradient(90deg, #FF6B6B, #FFD93D, #6BCB77, #4D96FF, #9B59B6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.speech-bubble {
+  position: relative;
+  background: #fff;
+  border: 3px solid #FFD93D;
+  border-radius: 20px;
+  padding: 12px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1E1A3C;
+  box-shadow: 0 4px 15px rgba(255, 217, 61, 0.25);
+}
+
+.speech-bubble::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-top: 12px solid #FFD93D;
+}

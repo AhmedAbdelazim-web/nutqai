@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "name": "ahmedabdelazeem",
+    "email": "ahmedabdalazeem012@gmail.com",
+    "password": "$2a$12$3xpYt1yXSGS3Cuyebrm39ufvKFc4Q5T4gGPQrdQBtEQ4fd3JOvp9e",
+    "role": "child",
+    "language": "ar",
+    "points": 589,
+    "level": "beginner",
+    "streak": {
+      "current": 1,
+      "best": 1,
+      "lastDate": "2026-04-25T11:40:26.199Z"
+    },
+    "badges": [],
+    "isActive": true,
+    "createdAt": "2026-04-24T21:13:46.419Z"
+  }
+]

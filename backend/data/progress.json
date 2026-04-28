@@ -1,0 +1,211 @@
+[
+  {
+    "_id": "eb0d2582-f3b3-42e6-a604-4f6147e433ef",
+    "user": "guest",
+    "totalSessions": 0,
+    "totalMinutes": 0,
+    "totalRecordings": 0,
+    "overallAccuracy": 0,
+    "weeklyStats": [],
+    "letterStats": [],
+    "recentSessions": [],
+    "badgesEarned": [],
+    "createdAt": "2026-04-24T21:10:20.174Z"
+  },
+  {
+    "_id": "93beb4ba-39ae-4742-8d1a-9747ca6f7527",
+    "user": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "totalSessions": 0,
+    "totalMinutes": 0,
+    "totalRecordings": 11,
+    "overallAccuracy": 88,
+    "weeklyStats": [],
+    "letterStats": [
+      {
+        "letter": "ب",
+        "attempts": 10,
+        "avgScore": 97,
+        "bestScore": 100,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "أ",
+        "attempts": 8,
+        "avgScore": 91,
+        "bestScore": 100,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "َ",
+        "attempts": 2,
+        "avgScore": 100,
+        "bestScore": 100,
+        "lastTrained": "2026-04-24T23:03:35.632Z"
+      },
+      {
+        "letter": "س",
+        "attempts": 3,
+        "avgScore": 97,
+        "bestScore": 100,
+        "lastTrained": "2026-04-24T23:04:47.001Z"
+      },
+      {
+        "letter": "د",
+        "attempts": 2,
+        "avgScore": 95,
+        "bestScore": 100,
+        "lastTrained": "2026-04-24T23:04:47.001Z"
+      },
+      {
+        "letter": "ن",
+        "attempts": 6,
+        "avgScore": 89,
+        "bestScore": 90,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "ا",
+        "attempts": 12,
+        "avgScore": 92,
+        "bestScore": 100,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "ت",
+        "attempts": 4,
+        "avgScore": 89,
+        "bestScore": 90,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "ع",
+        "attempts": 3,
+        "avgScore": 89,
+        "bestScore": 90,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "ل",
+        "attempts": 13,
+        "avgScore": 91,
+        "bestScore": 100,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "م",
+        "attempts": 6,
+        "avgScore": 91,
+        "bestScore": 100,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "ط",
+        "attempts": 4,
+        "avgScore": 89,
+        "bestScore": 90,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "ق",
+        "attempts": 5,
+        "avgScore": 91,
+        "bestScore": 100,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "ش",
+        "attempts": 5,
+        "avgScore": 89,
+        "bestScore": 90,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "ك",
+        "attempts": 3,
+        "avgScore": 89,
+        "bestScore": 90,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "ص",
+        "attempts": 4,
+        "avgScore": 91,
+        "bestScore": 100,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "ح",
+        "attempts": 7,
+        "avgScore": 90,
+        "bestScore": 100,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "ي",
+        "attempts": 5,
+        "avgScore": 91,
+        "bestScore": 100,
+        "lastTrained": "2026-04-25T11:40:26.191Z"
+      },
+      {
+        "letter": "ر",
+        "attempts": 8,
+        "avgScore": 97,
+        "bestScore": 100,
+        "lastTrained": "2026-04-24T23:05:07.525Z"
+      },
+      {
+        "letter": "ز",
+        "attempts": 1,
+        "avgScore": 100,
+        "bestScore": 100,
+        "lastTrained": "2026-04-24T23:04:23.946Z"
+      },
+      {
+        "letter": "و",
+        "attempts": 3,
+        "avgScore": 93,
+        "bestScore": 100,
+        "lastTrained": "2026-04-24T23:04:47.001Z"
+      },
+      {
+        "letter": "ء",
+        "attempts": 1,
+        "avgScore": 100,
+        "bestScore": 100,
+        "lastTrained": "2026-04-24T23:04:23.946Z"
+      },
+      {
+        "letter": "ف",
+        "attempts": 1,
+        "avgScore": 100,
+        "bestScore": 100,
+        "lastTrained": "2026-04-24T23:04:23.946Z"
+      },
+      {
+        "letter": "ة",
+        "attempts": 2,
+        "avgScore": 95,
+        "bestScore": 100,
+        "lastTrained": "2026-04-24T23:04:47.001Z"
+      },
+      {
+        "letter": "غ",
+        "attempts": 1,
+        "avgScore": 90,
+        "bestScore": 90,
+        "lastTrained": "2026-04-24T23:04:47.001Z"
+      },
+      {
+        "letter": "ظ",
+        "attempts": 6,
+        "avgScore": 50,
+        "bestScore": 67,
+        "lastTrained": "2026-04-24T23:05:30.876Z"
+      }
+    ],
+    "recentSessions": [],
+    "badgesEarned": [],
+    "createdAt": "2026-04-24T21:13:46.421Z"
+  }
+]

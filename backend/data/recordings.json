@@ -1,0 +1,413 @@
+[
+  {
+    "_id": "98e4fa67-b72b-4a7a-ab6b-af9754a705d4",
+    "user": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "targetText": "ش ش ش",
+    "exerciseType": "letters",
+    "targetLanguage": "ar",
+    "localPath": "C:\\Users\\Aio\\Downloads\\nutqai_phase1\\nutqai\\backend\\uploads\\audio\\audio_undefined_1777067640580.webm",
+    "duration": 9,
+    "transcription": {
+      "text": "ششش",
+      "confidence": 100,
+      "processedAt": "2026-04-24T21:54:00.601Z"
+    },
+    "analysis": {
+      "accuracyScore": 100,
+      "fluencyScore": 33,
+      "completenessScore": 95,
+      "pronunciationScore": 76,
+      "words": [],
+      "feedback": "ممتاز! نطقك واضح ودقيق. استمر في التدريب للحفاظ على هذا المستوى الرائع! 🌟",
+      "processedAt": "2026-04-24T21:54:00.601Z"
+    },
+    "status": "analyzed",
+    "createdAt": "2026-04-24T21:54:00.604Z"
+  },
+  {
+    "_id": "c3d3cfc6-5a82-4043-b7d8-a04197f975d7",
+    "user": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "targetText": "البحر أزرق",
+    "exerciseType": "letters",
+    "targetLanguage": "ar",
+    "localPath": "C:\\Users\\Aio\\Downloads\\nutqai_phase1\\nutqai\\backend\\uploads\\audio\\audio_undefined_1777067837810.webm",
+    "duration": 7,
+    "transcription": {
+      "text": "البحرازرق",
+      "confidence": 100,
+      "processedAt": "2026-04-24T21:57:17.825Z"
+    },
+    "analysis": {
+      "accuracyScore": 100,
+      "fluencyScore": 50,
+      "completenessScore": 95,
+      "pronunciationScore": 82,
+      "words": [
+        {
+          "letter": "ق",
+          "name": "qaaf",
+          "score": 68,
+          "errorType": "Omission"
+        }
+      ],
+      "feedback": "ممتاز! نطقك واضح ودقيق. استمر في التدريب للحفاظ على هذا المستوى الرائع! 🌟",
+      "processedAt": "2026-04-24T21:57:17.824Z"
+    },
+    "status": "analyzed",
+    "createdAt": "2026-04-24T21:57:17.827Z"
+  },
+  {
+    "_id": "6d938297-021c-475c-8112-4d7e21100894",
+    "user": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "targetText": "ب ب ب",
+    "exerciseType": "letters",
+    "targetLanguage": "ar",
+    "localPath": "C:\\Users\\Aio\\Downloads\\nutqai_phase1\\nutqai\\backend\\uploads\\audio\\audio_undefined_1777071777465.webm",
+    "duration": 8,
+    "transcription": {
+      "text": "ببب",
+      "confidence": 100,
+      "processedAt": "2026-04-24T23:02:57.486Z"
+    },
+    "analysis": {
+      "accuracyScore": 100,
+      "fluencyScore": 33,
+      "completenessScore": 95,
+      "pronunciationScore": 76,
+      "words": [],
+      "feedback": "ممتاز! نطقك واضح ودقيق. استمر في التدريب للحفاظ على هذا المستوى الرائع! 🌟",
+      "processedAt": "2026-04-24T23:02:57.486Z"
+    },
+    "status": "analyzed",
+    "createdAt": "2026-04-24T23:02:57.489Z"
+  },
+  {
+    "_id": "fe97d8c8-4f9e-4c68-bf50-ba851cab30ec",
+    "user": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "targetText": "ب ب ب",
+    "exerciseType": "letters",
+    "targetLanguage": "ar",
+    "localPath": "C:\\Users\\Aio\\Downloads\\nutqai_phase1\\nutqai\\backend\\uploads\\audio\\audio_undefined_1777071791573.webm",
+    "duration": 4,
+    "transcription": {
+      "text": "ببب",
+      "confidence": 100,
+      "processedAt": "2026-04-24T23:03:11.590Z"
+    },
+    "analysis": {
+      "accuracyScore": 100,
+      "fluencyScore": 33,
+      "completenessScore": 95,
+      "pronunciationScore": 76,
+      "words": [],
+      "feedback": "ممتاز! نطقك واضح ودقيق. استمر في التدريب للحفاظ على هذا المستوى الرائع! 🌟",
+      "processedAt": "2026-04-24T23:03:11.589Z"
+    },
+    "status": "analyzed",
+    "createdAt": "2026-04-24T23:03:11.591Z"
+  },
+  {
+    "_id": "0e21c3b4-0280-4be0-b412-1528d9c2aec0",
+    "user": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "targetText": "أَسَد",
+    "exerciseType": "words",
+    "targetLanguage": "ar",
+    "localPath": "C:\\Users\\Aio\\Downloads\\nutqai_phase1\\nutqai\\backend\\uploads\\audio\\audio_undefined_1777071815608.webm",
+    "duration": 7,
+    "transcription": {
+      "text": "اسد",
+      "confidence": 100,
+      "processedAt": "2026-04-24T23:03:35.627Z"
+    },
+    "analysis": {
+      "accuracyScore": 100,
+      "fluencyScore": 100,
+      "completenessScore": 95,
+      "pronunciationScore": 98,
+      "words": [],
+      "feedback": "ممتاز! نطقك واضح ودقيق. استمر في التدريب للحفاظ على هذا المستوى الرائع! 🌟",
+      "processedAt": "2026-04-24T23:03:35.627Z"
+    },
+    "status": "analyzed",
+    "createdAt": "2026-04-24T23:03:35.629Z"
+  },
+  {
+    "_id": "50abcf7e-bd0c-4d09-9e8e-509fc984ae9b",
+    "user": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "targetText": "أنا أتعلم النطق بشكل صحيح",
+    "exerciseType": "sentences",
+    "targetLanguage": "ar",
+    "localPath": "C:\\Users\\Aio\\Downloads\\nutqai_phase1\\nutqai\\backend\\uploads\\audio\\audio_undefined_1777071826376.webm",
+    "duration": 5,
+    "transcription": {
+      "text": "انااتعلمالنطءبشكلسحيح",
+      "confidence": 90,
+      "processedAt": "2026-04-24T23:03:46.393Z"
+    },
+    "analysis": {
+      "accuracyScore": 90,
+      "fluencyScore": 20,
+      "completenessScore": 86,
+      "pronunciationScore": 65,
+      "words": [
+        {
+          "letter": "ق",
+          "name": "qaaf",
+          "score": 63,
+          "errorType": "Mispronunciation"
+        },
+        {
+          "letter": "ص",
+          "name": "saad",
+          "score": 34,
+          "errorType": "Mispronunciation"
+        }
+      ],
+      "feedback": "ممتاز! نطقك واضح ودقيق. استمر في التدريب للحفاظ على هذا المستوى الرائع! 🌟",
+      "processedAt": "2026-04-24T23:03:46.393Z"
+    },
+    "status": "analyzed",
+    "createdAt": "2026-04-24T23:03:46.396Z"
+  },
+  {
+    "_id": "8812de09-9967-4d8e-b663-fd4bc3da28a0",
+    "user": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "targetText": "أنا أتعلم النطق بشكل صحيح",
+    "exerciseType": "sentences",
+    "targetLanguage": "ar",
+    "localPath": "C:\\Users\\Aio\\Downloads\\nutqai_phase1\\nutqai\\backend\\uploads\\audio\\audio_undefined_1777071844780.webm",
+    "duration": 11,
+    "transcription": {
+      "text": "انااتعلمالنطكبشكلسحيح",
+      "confidence": 90,
+      "processedAt": "2026-04-24T23:04:04.800Z"
+    },
+    "analysis": {
+      "accuracyScore": 90,
+      "fluencyScore": 20,
+      "completenessScore": 86,
+      "pronunciationScore": 65,
+      "words": [
+        {
+          "letter": "ق",
+          "name": "qaaf",
+          "score": 39,
+          "errorType": "Mispronunciation"
+        },
+        {
+          "letter": "ص",
+          "name": "saad",
+          "score": 39,
+          "errorType": "Mispronunciation"
+        }
+      ],
+      "feedback": "ممتاز! نطقك واضح ودقيق. استمر في التدريب للحفاظ على هذا المستوى الرائع! 🌟",
+      "processedAt": "2026-04-24T23:04:04.800Z"
+    },
+    "status": "analyzed",
+    "createdAt": "2026-04-24T23:04:04.803Z"
+  },
+  {
+    "_id": "d3d4ed3b-14fb-4ef9-bd26-5c845e0e1c52",
+    "user": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "targetText": "البحر أزرق والسماء صافية",
+    "exerciseType": "sentences",
+    "targetLanguage": "ar",
+    "localPath": "C:\\Users\\Aio\\Downloads\\nutqai_phase1\\nutqai\\backend\\uploads\\audio\\audio_undefined_1777071863923.webm",
+    "duration": 3,
+    "transcription": {
+      "text": "البحرازرقوالسماءصافيه",
+      "confidence": 100,
+      "processedAt": "2026-04-24T23:04:23.938Z"
+    },
+    "analysis": {
+      "accuracyScore": 100,
+      "fluencyScore": 25,
+      "completenessScore": 95,
+      "pronunciationScore": 73,
+      "words": [
+        {
+          "letter": "ق",
+          "name": "qaaf",
+          "score": 64,
+          "errorType": "Omission"
+        }
+      ],
+      "feedback": "ممتاز! نطقك واضح ودقيق. استمر في التدريب للحفاظ على هذا المستوى الرائع! 🌟",
+      "processedAt": "2026-04-24T23:04:23.938Z"
+    },
+    "status": "analyzed",
+    "createdAt": "2026-04-24T23:04:23.941Z"
+  },
+  {
+    "_id": "0290ee43-9572-453c-a2ed-e5c148fffd34",
+    "user": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "targetText": "الشمس مشرقة والطيور تغرد",
+    "exerciseType": "sentences",
+    "targetLanguage": "ar",
+    "localPath": "C:\\Users\\Aio\\Downloads\\nutqai_phase1\\nutqai\\backend\\uploads\\audio\\audio_undefined_1777071886977.webm",
+    "duration": 3,
+    "transcription": {
+      "text": "الشمسمشركهوالطيورتخرد",
+      "confidence": 90,
+      "processedAt": "2026-04-24T23:04:46.995Z"
+    },
+    "analysis": {
+      "accuracyScore": 90,
+      "fluencyScore": 25,
+      "completenessScore": 86,
+      "pronunciationScore": 67,
+      "words": [
+        {
+          "letter": "ق",
+          "name": "qaaf",
+          "score": 39,
+          "errorType": "Mispronunciation"
+        },
+        {
+          "letter": "غ",
+          "name": "ghayn",
+          "score": 34,
+          "errorType": "Mispronunciation"
+        }
+      ],
+      "feedback": "ممتاز! نطقك واضح ودقيق. استمر في التدريب للحفاظ على هذا المستوى الرائع! 🌟",
+      "processedAt": "2026-04-24T23:04:46.995Z"
+    },
+    "status": "analyzed",
+    "createdAt": "2026-04-24T23:04:46.997Z"
+  },
+  {
+    "_id": "8ce0fef0-0e54-4a99-b8ae-f6d72d367d9f",
+    "user": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "targetText": "ر ر ر",
+    "exerciseType": "letters",
+    "targetLanguage": "ar",
+    "localPath": "C:\\Users\\Aio\\Downloads\\nutqai_phase1\\nutqai\\backend\\uploads\\audio\\audio_undefined_1777071907502.webm",
+    "duration": 11,
+    "transcription": {
+      "text": "ررر",
+      "confidence": 100,
+      "processedAt": "2026-04-24T23:05:07.520Z"
+    },
+    "analysis": {
+      "accuracyScore": 100,
+      "fluencyScore": 33,
+      "completenessScore": 95,
+      "pronunciationScore": 76,
+      "words": [],
+      "feedback": "ممتاز! نطقك واضح ودقيق. استمر في التدريب للحفاظ على هذا المستوى الرائع! 🌟",
+      "processedAt": "2026-04-24T23:05:07.520Z"
+    },
+    "status": "analyzed",
+    "createdAt": "2026-04-24T23:05:07.522Z"
+  },
+  {
+    "_id": "1831e17e-9001-4316-a0cf-125bc4eb4166",
+    "user": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "targetText": "ظ ظ ظ",
+    "exerciseType": "letters",
+    "targetLanguage": "ar",
+    "localPath": "C:\\Users\\Aio\\Downloads\\nutqai_phase1\\nutqai\\backend\\uploads\\audio\\audio_undefined_1777071920550.webm",
+    "duration": 7,
+    "transcription": {
+      "text": "ظطط",
+      "confidence": 33,
+      "processedAt": "2026-04-24T23:05:20.566Z"
+    },
+    "analysis": {
+      "accuracyScore": 33,
+      "fluencyScore": 33,
+      "completenessScore": 31,
+      "pronunciationScore": 32,
+      "words": [
+        {
+          "letter": "ظ",
+          "name": "dhaa2",
+          "score": 63,
+          "errorType": "Mispronunciation"
+        }
+      ],
+      "feedback": "أنصحك بالبدء بأصوات بسيطة. استمع للنموذج الصحيح وقلده بتمعن.",
+      "processedAt": "2026-04-24T23:05:20.566Z"
+    },
+    "status": "analyzed",
+    "createdAt": "2026-04-24T23:05:20.569Z"
+  },
+  {
+    "_id": "b2587774-407f-4609-aeb3-cd629e6071c0",
+    "user": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "targetText": "ظ ظ ظ",
+    "exerciseType": "letters",
+    "targetLanguage": "ar",
+    "localPath": "C:\\Users\\Aio\\Downloads\\nutqai_phase1\\nutqai\\backend\\uploads\\audio\\audio_undefined_1777071930846.webm",
+    "duration": 12,
+    "transcription": {
+      "text": "ظطظ",
+      "confidence": 67,
+      "processedAt": "2026-04-24T23:05:30.866Z"
+    },
+    "analysis": {
+      "accuracyScore": 67,
+      "fluencyScore": 33,
+      "completenessScore": 64,
+      "pronunciationScore": 55,
+      "words": [
+        {
+          "letter": "ظ",
+          "name": "dhaa2",
+          "score": 54,
+          "errorType": "Mispronunciation"
+        }
+      ],
+      "feedback": "جيد، لكن يحتاج لمزيد من التدريب. كرّر الحروف الصعبة عدة مرات ببطء.",
+      "processedAt": "2026-04-24T23:05:30.865Z"
+    },
+    "status": "analyzed",
+    "createdAt": "2026-04-24T23:05:30.870Z"
+  },
+  {
+    "_id": "214f5b95-250b-4f2a-9a79-aaaf607c9153",
+    "user": "ec7b2037-3772-4e5f-96ac-f32a35431163",
+    "targetText": "أنا أتعلم النطق بشكل صحيح",
+    "exerciseType": "sentences",
+    "targetLanguage": "ar",
+    "localPath": "C:\\Users\\Aio\\Downloads\\nutqai_phase1\\nutqai\\backend\\uploads\\audio\\audio_undefined_1777117226140.webm",
+    "duration": 3,
+    "transcription": {
+      "text": "انااتعلمالنظكبشكلسحيح",
+      "confidence": 86,
+      "processedAt": "2026-04-25T11:40:26.165Z"
+    },
+    "analysis": {
+      "accuracyScore": 86,
+      "fluencyScore": 20,
+      "completenessScore": 82,
+      "pronunciationScore": 63,
+      "words": [
+        {
+          "letter": "ط",
+          "name": "taa2",
+          "score": 69,
+          "errorType": "Mispronunciation"
+        },
+        {
+          "letter": "ق",
+          "name": "qaaf",
+          "score": 37,
+          "errorType": "Mispronunciation"
+        },
+        {
+          "letter": "ص",
+          "name": "saad",
+          "score": 52,
+          "errorType": "Mispronunciation"
+        }
+      ],
+      "feedback": "أداء جيد جداً! هناك بعض التحسينات البسيطة. ركّز على الحروف المظللة باللون الأحمر.",
+      "processedAt": "2026-04-25T11:40:26.165Z"
+    },
+    "status": "analyzed",
+    "createdAt": "2026-04-25T11:40:26.182Z"
+  }
+]
